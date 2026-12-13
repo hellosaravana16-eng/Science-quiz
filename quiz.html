@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Quiz/Kids Learning Portal</title>
+<link rel="stylesheet" href="style.css">
+<style>
+    .header {
+    padding: 12px;
+    background-color: rgb(191, 255, 81);
+    text-align: center;
+   }
+   button {
+    background-color: rgb(255, 255, 0);
+
+   }
+ p {
+  text-align: center;
+ }
+ button[type="submit"],
+input[type="submit"] {
+  display: block;
+  margin: 0 auto;
+}
+</style>
+</head>
+<body>
+    <div class="header">
+    <h1> Take the Science Quiz! </h1>
+    </div>
+
+  <div class="content">
+  <form id="quizForm"></form>
+  
+  <p><strong>1. Which planet is the closest to the Sun? </strong><br>
+  <input type="radio" name="q1" value="a"> Venus<br>
+  <input type="radio" name="q1" value="b"> Earth<br>
+  <input type="radio" name="q1" value="c"> Mercury<br>
+  </p>
+
+
+   <p><strong>2. What gas do plants absorb from the air to make their food? </strong><br>
+  <input type="radio" name="q2" value="a"> Nitrogen <br>
+  <input type="radio" name="q2" value="b">  Carbon dioxide<br>
+  <input type="radio" name="q2" value="c">  Oxygen <br>
+  </p>
+
+   <p><strong>3. What is the largest organ on the human body?</strong><br>
+  <input type="radio" name="q3" value="a">  skin<br>
+  <input type="radio" name="q3" value="b">  brain<br>
+  <input type="radio" name="q3" value="c">  heart<br>
+  </p>
+
+   <p><strong>4. How many bones are in an adult human body?</strong><br>
+  <input type="radio" name="q4" value="a"> 306<br>
+  <input type="radio" name="q4" value="b"> 206<br>
+  <input type="radio" name="q4" value="c"> 226<br>
+  </p> 
+
+  <p><strong>5. What are the three main states of matter? </strong><br>
+  <input type="radio" name="q5" value="a"> Hot, Cold, Warm <br>
+  <input type="radio" name="q5" value="b"> Carbon dioxide, Nitrogen, Oxygen <br>
+  <input type="radio" name="q5" value="c"> Solid, liquid, and gas<br>
+  </p>
+
+    <p><strong> 6. What do you call a scientist who studies rocks and the Earth? </strong><br>
+  <input type="radio" name="q6" value="a"> Archaeologist<br>
+  <input type="radio" name="q6" value="b"> Geologist<br>
+  <input type="radio" name="q6" value="c"> Scientist<br>
+  </p>
+
+    <p><strong> 7. What force pulls objects toward the center of the Earth?</strong><br>
+  <input type="radio" name="q7" value="a"> Gravity<br>
+  <input type="radio" name="q7" value="b"> Air <br>
+  <input type="radio" name="q7" value="c"> Magnet<br>
+  </p>
+
+    <p><strong> 8. What is the chemical formula of water? </strong><br>
+  <input type="radio" name="q8" value="a"> CO₂<br>
+  <input type="radio" name="q8" value="b"> H₂O<br>
+  <input type="radio" name="q8" value="c"> FeCl₃<br>
+  </p>
+
+    <p><strong> 9. Which gas do we breathe in?</strong><br>
+  <input type="radio" name="q9" value="a"> Carbon Dioxide<br>
+  <input type="radio" name="q9" value="b"> Oxygen<br>
+  <input type="radio" name="q9" value="c"> Nitrogen<br>
+  </p>
+
+    <p><strong> 10. 2. What do you call a caterpillar's transformation into a butterfly?</strong><br>
+  <input type="radio" name="q10" value="a"> Photosynthesis <br>
+  <input type="radio" name="q10" value="b"> Transformers <br>
+  <input type="radio" name="q10" value="c"> Metamorphosis<br>
+  </p>
+
+<button type="submit">Submit Quiz</button>
+<p id="result"></p>
+ </form>
+ </div>
+ <script>
